@@ -1,0 +1,13 @@
+{
+  "buildCommand": "pip install -r requirements.txt && npm install && npm run build",
+  "outputDirectory": "dist",
+  "installCommand": "pip install -r requirements.txt && npm install",
+  "framework": "nextjs",
+  "nodeVersion": "18.x",
+  "pythonVersion": "3.11",
+  "functions": {
+    "api/**/*.py": {
+      "runtime": "python3.11"
+    }
+  }
+}
